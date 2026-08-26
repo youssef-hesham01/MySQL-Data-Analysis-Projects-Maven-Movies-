@@ -1,5 +1,4 @@
 ![Maven Movies Banner](./images/banner.png) 
-*(Note: Replace the image name above with your actual banner image name if you have one)*
 
 # 🎬 MySQL for Data Analysis: Maven Movies Projects
 
@@ -13,8 +12,8 @@ As a **Telecommunications Engineer**, handling large datasets and extracting act
 ## 🗄️ Database Schema (ER Diagram)
 Understanding the data architecture is the first step in any analysis. Below is the Entity-Relationship (ER) diagram for the Maven Movies database, which consists of 16 related tables covering inventory, business operations, and customer data.
 
-![Maven Movies Database Schema](./images/schema.jpg)
-*(Note: Upload the image of the tables to the 'images' folder and name it schema.jpg)*
+![Maven Movies Database Schema](./images/schema.png)
+
 
 ---
 
