@@ -2,6 +2,10 @@
 
 # 🎬 MySQL for Data Analysis: Maven Movies Projects
 
+![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
+![Data Analysis](https://img.shields.io/badge/Data_Analysis-FF9E0F?style=for-the-badge&logo=data&logoColor=white)
+
+
 ## 📌 Overview
 This repository contains my practical projects completed during the "MySQL for Data Analysis" course by Maven Analytics. The projects demonstrate my ability to extract, manipulate, and analyze relational databases using SQL to solve real-world business problems. 
 
